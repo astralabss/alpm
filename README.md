@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/ALPM-v3.0-orange?style=for-the-badge" alt="ALPM Version">
-  <img src="https://img.shields.io/badge/Developer-Atyro%20Labs-white?style=for-the-badge" alt="Atyro Labs">
+  <img src="https://img.shields.io/badge/Developer-Atyro%20Labs-white?style=for-the-badge" alt="Astra Labs">
   <img src="https://img.shields.io/badge/Platform-Proxmox%20VE%207%20%2F%208%20%2F%209-orange?style=for-the-badge" alt="Proxmox VE">
   <img src="https://img.shields.io/badge/Node.js-20%2B-green?style=for-the-badge" alt="Node.js">
   <img src="https://img.shields.io/badge/noVNC%20%2B%20xterm.js-Consoles-0ea5e9?style=for-the-badge" alt="noVNC and xterm.js">
@@ -15,17 +15,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/atyrolabs/alpm">GitHub Repository</a> •
-  <a href="https://github.com/atyrolabs">Atyro Labs</a> •
+  <a href="https://github.com/astralabss/alpm">GitHub Repository</a> •
+  <a href="https://github.com/astralabss">Atyro Labs</a> •
   <a href="ALPM-API_DOCS.md">API Documentation</a> •
-  <a href="https://github.com/atyrolabs/alpm/issues">Report Issues</a>
+  <a href="https://github.com/astralabss/alpm/issues">Report Issues</a>
 </p>
 
 ---
 
 ## 🚀 Introduction
 
-**ALPM (Atyro Labs Proxmox Management) v3.0** is a full-featured Proxmox VE VPS management panel developed by **Atyro Labs**.
+**ALPM (ASTRA Labs Proxmox Management) v3.0** is a full-featured Proxmox VE VPS management panel developed by **Atyro Labs**.
 
 Built on **Node.js, Express.js, EJS, SQLite (`better-sqlite3`), and Socket.IO** communicating directly with the official Proxmox VE REST API, ALPM v3.0 provides a fast, responsive, multi-view control panel for provisioning, monitoring, and managing **QEMU/KVM Virtual Machines** and **LXC Containers** across multiple Proxmox nodes — including Cloudflare-proxied endpoints.
 
@@ -40,7 +40,7 @@ Built on **Node.js, Express.js, EJS, SQLite (`better-sqlite3`), and Socket.IO** 
 - **Dynamic OS CDN Icons & Guest Agent Detection**: Automatic OS icon resolution (`thesvg.org`) and real OS/ISO/Cloud-Init image labels via Proxmox **QEMU Guest Agent** (`agent/get-osinfo`), Cloud-Init metadata, and mounted ISO detection.
 - **Node Locations, Country Flags & Alert Muting**: Assign ISO country flags (`flagcdn.com`) to Proxmox nodes, mute noisy node alerts per node, and keep node-down alerts strictly admin-only.
 - **Safe OS Reinstall**: Reinstalling a VPS preserves its original CPU, RAM, disk size, and IP/network configuration.
-- **Admin Overview & Upstream Version Check**: Live cluster capacity overview, recent audit events, and one-click upstream version check against `atyrolabs/alpm`.
+- **Admin Overview & Upstream Version Check**: Live cluster capacity overview, recent audit events, and one-click upstream version check against `astralabss/alpm`.
 - **Hardened Security & Encryption**: **HKDF-SHA256 + AES-256-GCM** credential encryption at rest, `session_version` instant session invalidation, strict CSRF + Origin checks, WebSocket session-cookie binding, zero-trust file shield, and user-enumeration protection.
 
 ---
@@ -123,7 +123,7 @@ node -v && npm -v
 
 ### Step 3 — Clone the Repository
 ```bash
-git clone https://github.com/atyrolabs/alpm.git
+git clone https://github.com/astralabss/alpm.git
 cd alpm
 ```
 
@@ -348,5 +348,5 @@ ALPM is licensed under the MIT License. See the [LICENSE](LICENSE) file for deta
 <p align="center">
   <b>Developed & Maintained with ❤️ by Atyro Labs</b><br>
   <sub>Next-Generation Cloud & Virtualization Management Infrastructure</sub><br><br>
-  <a href="https://github.com/atyrolabs/alpm">⭐ Star ALPM on GitHub</a>
+  <a href="https://github.com/astralabss/alpm">⭐ Star ALPM on GitHub</a>
 </p>
